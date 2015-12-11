@@ -44,4 +44,4 @@ In the map panel, background colors will differentiate between different tiles. 
 
 # Splash Screen
 
-ASCII art logos are in ```dat/``` as ```logo_en.txt``` and ```logo_jp.txt```. Created by the ![DeGraeve tool](http://www.degraeve.com/img2txt.php) and edited afterward.
+ASCII art logos are in ```dat/``` as ```logo_en.txt``` and ```logo_jp.txt```. Created by the [DeGraeve tool](http://www.degraeve.com/img2txt.php) and edited afterward.
