@@ -9,6 +9,7 @@ Sample class entries; fill out in the future once we've decided on the classes t
   * Rally Strength
   * Axefaire
 * Stats
+
 HP | STR | MAG | SKL | SPD | LCK | DEF | RES
 -- | --- | --- | --- | --- | --- | --- | ---
 30 | 13  | 0   | 5   | 11  | 0   | 5   | 1
