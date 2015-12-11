@@ -10,9 +10,12 @@ Sample class entries; fill out in the future once we've decided on the classes t
   * Axefaire
 * Stats
 
-HP | STR | MAG | SKL | SPD | LCK | DEF | RES
--- | --- | --- | --- | --- | --- | --- | ---
-30 | 13  | 0   | 5   | 11  | 0   | 5   | 1
+
+| HP | STR | MAG | SKL | SPD | LCK | DEF | RES |
+| -- | --- | --- | --- | --- | --- | --- | --- |
+| 30 | 13  | 0   | 5   | 11  | 0   | 5   | 1   |
+
+
 
 # Implementation
 To be determined! Nothing is set in stone yet.
