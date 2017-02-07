@@ -1,5 +1,3 @@
-Welcome to the FE-CLI wiki!
-
 # dependencies
 * CMake 2.8
 * ncurses
