@@ -10,6 +10,8 @@ Character stats are pretty complicated owing to the sheer number of Fire Emblem 
 Note that some games do not have Constitution, others combine Strength and Magic, and still others combine Magic and Resistance.
 In the event a game combines two or more stats, simply copy those stats; otherwise, a 0 will indicate that stat is unnecessary.
 
+For more information, see the [Stats](Stats) page.
+
 # Characters
 ```
 {
