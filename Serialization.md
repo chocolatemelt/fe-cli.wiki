@@ -10,22 +10,22 @@ JSON data is used to store the character, class, map formation and save data.
 	"loyalty" : 'a',
 	"affinity": 't',
 	"job" : feClass(General),
-        "supports" : TBI,
-        "weaponrank" : feWeaponRank("Sword":'A', "Axe":'C', ...),
-        "current_level" : 5,
-        "internal_level" : 5,
+    "supports" : TBI,
+    "weaponrank" : feWeaponRank("Sword":'A', "Axe":'C', ...),
+    "current_level" : 5,
+    "internal_level" : 5,
 	"base" : feStats(48, 18, 18, 20, 10, 15, 30, 15, 20, 5),
 	"current" : feStats(48, 18, 18, 20, 10, 15, 30, 15, 20, 5),
-        "cap" : feStats(60, 30, 30, 35, 15, 20, 40, 25, 30, 10),
-        "bonus" : feStats(5, 0, 0, 0, 0, 0, 0, 0, 0, 0),
+    "cap" : feStats(60, 30, 30, 35, 15, 20, 40, 25, 30, 10),
+    "bonus" : feStats(5, 0, 0, 0, 0, 0, 0, 0, 0, 0),
 	"growth" : feStats(85, 50, 50, 10, 10, 30, 10, 10, 5, 0),
-        "current_experience" : 5000
+    "current_experience" : 5000
 	"activeSkills" : vector<feSkills>
-        "inactiveSkills" : vector<feSkills>
-        "bag" : vector<feItem>
-        "equipped" : *feItem
-        "pair" : *feCharacter
-        "mainPair" : 1
+    "inactiveSkills" : vector<feSkills>
+    "bag" : vector<feItem>
+    "equipped" : *feItem
+    "pair" : *feCharacter
+    "mainPair" : 1
 }
 ```
 
