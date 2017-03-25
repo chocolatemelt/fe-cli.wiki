@@ -11,4 +11,4 @@ $ cmake ..
 $ make
 ```
 
-See [Building] for more details on various platforms.
+See [Building](Building) for more details on various platforms.
