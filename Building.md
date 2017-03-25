@@ -2,7 +2,7 @@
 Building should be more or less the same for most systems, due to CMake; Windows is a bit of a pain depending on how your environment is set up.
 
 ### Windows x Cygwin
-I highly recommend installing [Babum](http://babun.github.io/); while it's not perfect, it's certainly an upgrade from a raw Cygwin installation. From there, you should be able to run `pact install ncurses cmake` and have things build fine. There are a couple caveats to this, however -
+I highly recommend installing [Babun](http://babun.github.io/); while it's not perfect, it's certainly an upgrade from a raw Cygwin installation. From there, you should be able to run `pact install ncurses cmake` and have things build fine. There are a couple caveats to this, however -
 * If you have already installed CMake - especially the Windows binary for it outside of Cygwin, which is most likely the better choice if you have other plans for Windows development - then it won't be able to find the ncurses shared library `libncurses.a`. You need to add `-D CURSES_LIBRARY=/path/to/libncurses.a` to help it find the library. For Cygwin, this is most likely `/usr/lib/libncurses.a`.
 * If you have CMake and ncurses but it's complaining about `CURSES_INCLUDE_PATH`, that is most likely `/usr/include/ncurses` - however this shouldn't ever happen if you properly include the library.
 * If you want to switch from Visual Studio to a different build system or vice-versa, add `-G <your-build-system>`. You can find it from the output of `cmake --help`, though Cygwin CMake has issues identifying Visual Studio. If your CMake doesn't correctly identify the location of your Visual Studio `ld`, you may want to uninstall the Cygwin version and install the Windows binaries instead and put it in your `PATH`.
