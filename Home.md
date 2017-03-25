@@ -1,8 +1,8 @@
-# dependencies
+# Dependencies
 * CMake 2.8
 * ncurses
 
-# building
+# Building
 ```
 $ git clone https://github.com/chocolatemelt/fe-cli.git
 $ cd fe-cli
@@ -10,3 +10,5 @@ $ mkdir build && cd build
 $ cmake ..
 $ make
 ```
+
+See [Building] for more details on various platforms.
