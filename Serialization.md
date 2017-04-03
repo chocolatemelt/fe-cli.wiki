@@ -7,20 +7,20 @@ JSON data is used to store the character, class, map formation and save data.
 	"name" : "Hector",
 	"uniq" : "He",
 	"gender" : 1,
-	"loyalty" : 'a',
-	"affinity": 't',
-	"job" : 'general',
+	"loyalty" : "a",
+	"affinity": "t",
+	"job" : "general",
 	"supports" : [
-		"eliwood" : 'd',
-		"lyn" : 'd',
-		"oswin" : 'd',
-		"matthew" : 'd',
-		"serra" : 'd',
-		"farina" : 'd'
+		"eliwood" : "d",
+		"lyn" : "d",
+		"oswin" : "d",
+		"matthew" : "d",
+		"serra" : "d",
+		"farina" : "d"
 	],
 	"weaponrank" : [
-		"lance" : 'a',
-		"axe" : 'a'
+		"lance" : "a",
+		"axe" : "a"
 	],
 	"current_level" : 20,
 	"base" : [48, 18, 18, 20, 10, 15, 30, 15, 20, 5],
