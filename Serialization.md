@@ -10,18 +10,18 @@ JSON data is used to store the character, class, map formation and save data.
 	"loyalty" : "a",
 	"affinity": "t",
 	"job" : "general",
-	"supports" : [
+	"supports" : {
 		"eliwood" : "d",
 		"lyn" : "d",
 		"oswin" : "d",
 		"matthew" : "d",
 		"serra" : "d",
 		"farina" : "d"
-	],
-	"weaponrank" : [
+	},
+	"weaponrank" : {
 		"lance" : "a",
 		"axe" : "a"
-	],
+	},
 	"current_level" : 20,
 	"base" : [48, 18, 18, 20, 10, 15, 30, 15, 20, 5],
 	"current" : [48, 18, 18, 20, 10, 15, 30, 15, 20, 5],
@@ -31,10 +31,10 @@ JSON data is used to store the character, class, map formation and save data.
 	"current_experience" : 0,
 	"activeSkills" : [],
 	"inactiveSkills" : [],
-	"bag" : [
+	"bag" : {
 		"fe6_brave_axe" : 30,
 		"fe6_silver_lance" : 20
-	],
+	},
 	"equipped" : 0,
 }
 ```
