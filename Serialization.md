@@ -6,6 +6,7 @@ JSON data is used to store the character, class, map formation and save data.
 {
 	"name" : "Hector",
 	"uniq" : "He",
+	"modifier" : "fe6",
 	"gender" : 1,
 	"loyalty" : "a",
 	"affinity": "t",
@@ -19,26 +20,27 @@ JSON data is used to store the character, class, map formation and save data.
 		"farina" : "d"
 	},
 	"weaponrank" : {
-		"lance" : "a",
-		"axe" : "a"
+		"lance" : 201,
+		"axe" : 201
 	},
-	"current_level" : 20,
+	"level" : 20,
 	"base" : [48, 18, 18, 20, 10, 15, 30, 15, 20, 5],
 	"current" : [48, 18, 18, 20, 10, 15, 30, 15, 20, 5],
 	"cap" : [60, 30, 30, 35, 15, 20, 40, 25, 30, 10],
 	"bonus" : [5, 0, 0, 0, 0, 0, 0, 0, 0, 0],
 	"growth" : [85, 50, 50, 10, 10, 30, 10, 10, 5, 0],
-	"current_experience" : 0,
+	"experience" : 0,
 	"activeSkills" : [],
 	"inactiveSkills" : [],
 	"bag" : {
-		"fe6_brave_axe" : 30,
-		"fe6_silver_lance" : 20
+		"Brave Axe" : 30,
+		"Silver Lance" : 20
 	},
 	"equipped" : 0,
 }
 ```
 
+Note the modifier, which determines the origin of this character. While he will be compatible with other titles, there may be moving pains, such as the lack of skills.
 
 # Character Stats
 Character stats are pretty complicated owing to the sheer number of Fire Emblem games and how they've evolved over the years. Each character's stats is stored in a feStats class. This is basically a list of integers with each stat seen in some iteration of a game getting its own value. Thus, the following:
@@ -51,8 +53,33 @@ Note that some games do not have Constitution, others combine Strength and Magic
 For more information, see the [Stats](Stats) page.
 
 # Classes
-Soon(TM)
+```
+{
+	"name" : "general",
+	"modifier" : "fe6",
+	"advanced" : true,
+	"promotion" : [],
+	"base" : [21,8,0,4,3,0,13,3,15,5],
+	"baseF" : [-1,0,0,1,2,0,-2,1,-4,0],
+	"cap" : [60,27,0,25,21,30,30,25,20,15],
+	"capF" : [0,-2,0,0,1,0,0,1,0,0],
+	"growth" : [75,30,0,25,10,20,23,15,0,0],
+	"growthF" : [75,30,0,35,10,20,23,15,0,0],
+	"weapons" : ["lance","axe"],
+	"skills" : [],
+}
+```
+
+Note that `promotion` normally holds promotable classes - including demotions, if possible. Further note that `skills` normally holds two skills in the array, which are learned at the respective level of that class (0/10 for base classes and 5-15 for advanced classes, respectively).
 
 # Maps
+```
+{
+}
+```
 
 # Saves
+```
+{
+}
+```
