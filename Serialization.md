@@ -33,7 +33,7 @@ JSON data is used to store the character, class, map formation and save data.
 	"activeSkills" : [],
 	"inactiveSkills" : [],
 	"bag" : {
-		"Brave Axe" : 30,
+		"Hero Axe" : 30,
 		"Silver Lance" : 20
 	},
 	"equipped" : 0,
@@ -71,6 +71,26 @@ For more information, see the [Stats](Stats) page.
 ```
 
 Note that `promotion` normally holds promotable classes - including demotions, if possible. Further note that `skills` normally holds two skills in the array, which are learned at the respective level of that class (0/10 for base classes and 5-15 for advanced classes, respectively).
+
+# Items
+Items are divided into two main categories: weapons and consumables. Some consumables are permanent; others are temporary for the map.
+
+```
+{
+	"name" : "Hero Axe",
+	"modifier" : "fe6",
+	"rank" : "b",
+	"mt" : 10,
+	"hit" : 55,
+	"crt" : 0,
+	"rng" : 1,
+	"wt" : 16,
+	"wex" : 1,
+	"worth" : 2250,
+	"stats" : [0,0,0,0,0,0,0,0,0,0]
+}
+```
+This is a Brave weapon (prefixed Hero in FE6). Note that it does not use the `stats` array at all; in FE14, the same weapon would incur a Spd penalty.
 
 # Maps
 ```
