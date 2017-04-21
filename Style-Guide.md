@@ -64,3 +64,12 @@ void function(args) {
 ...
 }
 ```
+
+### Pointer Tokens
+`&` and `*` should always directly precede the variable or argument; I don't even understand why this isn't standard
+practice.
+```$xslt
+int a = 0;
+int *b = &a;
+void function(int &arg) { ... }
+```
