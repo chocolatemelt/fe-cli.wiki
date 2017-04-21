@@ -37,6 +37,9 @@ int feClass:function(const int variable, int &modifiedVariable) {
 }
 ```
 
+### Ordering
+Prefer alphabetical order when possible (for example, imports, functions, member variables).
+
 ### Naming
 Camelcase for everything:
 ```
