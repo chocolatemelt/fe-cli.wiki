@@ -30,7 +30,7 @@ Same line please!
  * @modifies
  *    modifiedVariable: some explanation
  *
- * @returns some variable or other return value, if necessary
+ * @return some variable or other return value, if necessary
  */
 int feClass:function(const int variable, int &modifiedVariable) {
 ...
