@@ -18,3 +18,49 @@ class Class {
 ### Brackets
 
 Same line please!
+
+### Function Documentation
+```
+/**
+ * int function()
+ * Some description of the function, if necessary.
+ * @param
+ *    variable: some description
+ *
+ * @modifies
+ *    modifiedVariable: some explanation
+ *
+ * @returns some variable or other return value, if necessary
+ */
+int feClass:function(const int variable, int &modifiedVariable) {
+...
+}
+```
+
+### Naming
+Camelcase for everything:
+```
+int someVariableName;
+```
+
+Highly prefer fully written variables:
+```
+int critical;
+int getCritical() { return critical; }
+```
+
+Avoid single letter arguments:
+```
+void useCritical(int critical) {
+...
+}
+```
+
+### Parentheses
+
+No space between keyword / function and parentheses, but a space to separate the bracket:
+```
+void function(args) {
+...
+}
+```
