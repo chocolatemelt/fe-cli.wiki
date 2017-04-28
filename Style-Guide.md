@@ -85,3 +85,35 @@ int a = 0;
 int *b = &a;
 void function(int &arg) { ... }
 ```
+
+### Test Cases
+This project uses [Catch](https://github.com/philsquared/Catch), a single-header automated test framework for C++ that
+is extremely easy to use (at least, in my opinion). Test cases are pretty simple to write, and should either go in their
+own `.cpp` file or added to one of the existing ones, all of which must go under `/tests`.
+
+Test sources should always contain the following generic header:
+```
+/**
+ * tests/<source>.cpp
+ * Generic description of what tests are contained.
+ */
+```
+
+Test cases should generally have a descriptive, concise name with proper capitalization.
+Test labels should be wrapped in brackets, and contain some sort of descriptive tag (if all else fails, just use the
+the object name):
+```
+TEST_CASE("Generic test name", "[combat]") {
+...
+}
+```
+
+Group similar test cases together under the same test case, using the `SECTION` macro to group them. `SECTION` labels
+should also be properly capitalized, and describe the following tests:
+```
+SECTION("Generic operations") {
+...
+}
+```
+
+Test cases should be thorough and, at a bare minimum, test each function (even trivial ones).
